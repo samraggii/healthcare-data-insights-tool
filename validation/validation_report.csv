@@ -1,0 +1,7 @@
+check_name,total,distinct_ct,broken_fk,violations,null_member,null_provider,out_of_range
+member_id_uniqueness,75.0,75.0,,,,,
+provider_id_uniqueness,30.0,30.0,,,,,
+claim_fk_integrity,,,0.0,,,,
+paid_le_allowed,,,,0.0,,,
+nulls_in_required,,,,,0.0,0.0,
+date_in_enrollment,,,,,,,0.0

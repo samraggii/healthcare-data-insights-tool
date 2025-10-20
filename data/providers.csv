@@ -1,0 +1,31 @@
+provider_id,specialty,in_network
+PR2000,Emergency,1
+PR2001,Cardiology,1
+PR2002,Cardiology,0
+PR2003,Cardiology,1
+PR2004,Hospitalist,1
+PR2005,Cardiology,1
+PR2006,Oncology,1
+PR2007,Primary Care,1
+PR2008,Psychiatry,1
+PR2009,Pediatrics,1
+PR2010,Cardiology,1
+PR2011,Emergency,1
+PR2012,Cardiology,1
+PR2013,Emergency,1
+PR2014,Oncology,1
+PR2015,Emergency,0
+PR2016,Pediatrics,1
+PR2017,Primary Care,1
+PR2018,Emergency,0
+PR2019,Emergency,1
+PR2020,Primary Care,1
+PR2021,Pediatrics,1
+PR2022,Cardiology,1
+PR2023,Emergency,1
+PR2024,Primary Care,1
+PR2025,Oncology,1
+PR2026,Primary Care,1
+PR2027,Oncology,0
+PR2028,Pediatrics,1
+PR2029,Cardiology,1

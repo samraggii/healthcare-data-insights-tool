@@ -1,0 +1,10 @@
+# Ignore SQLite DB and Excel output
+*.db
+*.xlsx
+*.csv
+
+# Ignore environment and system files
+__pycache__/
+*.pyc
+.env/
+.vscode/
